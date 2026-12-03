@@ -1,0 +1,92 @@
+# ==============
+# Secrets & Credentials — NEVER COMMIT
+# ==============
+keystore.properties
+*.jks
+!*.jks.bak
+KEYSTORE_BACKUP.txt
+KEYSTORE_BACKUP.txt.bak
+local.properties
+*.p12
+*.pfx
+secrets/
+.env
+.env.*
+!.env.example
+
+# ==============
+# Build Outputs — Generated, not source
+# ==============
+build/
+!**/build.gradle.kts
+!**/build.gradle
+app/build/
+gradle/wrapper/gradle-wrapper.jar
+**/.cxx/
+**/*.apk
+**/*.aab
+**/*.aar
+**/*.ap_
+**/outputs/
+**/mapping/
+**/intermediates/
+**/generated/
+**/tmp/
+**/kotlin/
+**/kotlinToolingMetadata/
+backups/
+
+# ==============
+# Gradle Daemon & Caches
+# ==============
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+**/.gradle/
+**/caches/
+**/daemon/
+**/launcher-report.xml
+
+# ==============
+# Kotlin Compiler Cache
+# ==============
+.kotlin/
+
+# ==============
+# IDE & Editor Files
+# ==============
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.mymetadata
+.DS_Store
+Thumbs.db
+*~
+
+# ==============
+# Android Studio Run Configurations (optional - uncomment if needed)
+# ==============
+# .run/
+
+# ==============
+# Temporary Files
+# ==============
+*.log
+*.log.*
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# ==============
+# Screenshots & Images from development (keep source assets, ignore dev screenshots)
+# ==============
+# Uncomment below to exclude all PNG screenshots except those in assets/
+# *.png
+# !assets/**/*.png
+# !app/src/main/res/drawable*/**/*.png

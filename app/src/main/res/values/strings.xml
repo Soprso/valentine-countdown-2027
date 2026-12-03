@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Valentine Countdown</string>
+    <string name="brand_name">Valentine&#8217;s Countdown by Shadow Studio Labs</string>
+
+    <!-- Home -->
+    <string name="home_heading">Valentine&#8217;s Day Countdown</string>
+    <string name="celebration_message">Valentine&#8217;s Day is Here! ❤️</string>
+    <string name="content_description_countdown">Countdown to Valentine&#8217;s Day</string>
+    <string name="content_description_facts">Did you know fact about Valentine&#8217;s Day</string>
+
+    <!-- Countdown labels -->
+    <string name="label_days">DAYS</string>
+    <string name="label_hours">HOURS</string>
+    <string name="label_minutes">MINUTES</string>
+    <string name="label_seconds">SECONDS</string>
+
+    <!-- Did You Know -->
+    <string name="did_you_know_title">Did You Know?</string>
+    <string name="did_you_know_icon_content_desc">Heart icon</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_collection">Collection</string>
+    <string name="nav_wallpapers">Wallpapers</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Placeholders -->
+    <string name="placeholder_coming_soon">Coming soon in a future update.</string>
+
+    <!-- Generic -->
+    <string name="back">Back</string>
+</resources>
